@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hi, I'm Raiseh 👋
 
-<!--
-**Raiseh/Raiseh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Game UI & Logo Designer** specializing in **2D & Pixel Art**.  
+I design clean interfaces, custom icons, and visual identities for indie games and servers.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎨 Selected Works
+
+| UI & Pixel Icons | Logos & Branding |
+| :---: | :---: |
+| ![UI & Icons](link-immagine-1.png) | ![Logos](link-immagine-2.png) |
+| *Game Interfaces & Pixel Art Icons* | *Indie Studio & Server Branding* |
+
+---
+
+### 🛠️ What I Do & Tools
+* **Game UI & HUDs:** 2D & pixel-art interfaces, menus, and layouts
+* **Branding & Icons:** Custom logos, crests, and game/server icons
+* **Tools:** Aseprite • Vector & 2D Graphics
+
+---
+
+### 📬 Contact
+* **Discord:** `raiseh`
